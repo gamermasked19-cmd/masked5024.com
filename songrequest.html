@@ -1,6 +1,7 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
-<title>MASKED_5024 — Song Request</title><link rel="stylesheet" href="style.css"><style>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1.0" name="viewport"/>
+<title>MASKED_5024 — Song Request</title><link href="style.css" rel="stylesheet"/><style>
 .song-page .section{max-width:1200px}.song-layout{display:grid;grid-template-columns:1.35fr .65fr;gap:24px;align-items:start}
 .song-player-card,.song-queue-card,.song-admin-card{border:1px solid rgba(35,135,255,.4);border-radius:18px;background:rgba(4,10,20,.88);box-shadow:0 18px 60px rgba(0,0,0,.35);overflow:hidden}
 .song-player-wrap{aspect-ratio:16/9;background:#000;position:relative}#ytplayer{width:100%;height:100%}.song-now{padding:18px 20px;border-top:1px solid rgba(255,255,255,.08)}
@@ -19,15 +20,15 @@
 </style></head>
 <body class="song-page">
 <header class="site-header"><div class="nav"><a class="brand" href="index.html">MASKED<span>_5024</span></a>
-<button class="mobile-menu-toggle" type="button" aria-expanded="false" aria-label="Open menu">☰</button>
-<nav><a href="index.html">🏠 HOME</a><a href="casinos.html">🎰 CASINOS</a><a href="slotcall.html">🎰 SLOT CALL</a><a href="songrequest.html" class="active">🎵 SONG REQUEST</a><a href="guessbalance.html">💰 GUESS BALANCE</a><a href="bonushunt.html">🎰 BONUS HUNT</a><a href="leaderboard.html">🏆 LEADERBOARD</a></nav></div></header>
+<button aria-expanded="false" aria-label="Open menu" class="mobile-menu-toggle" type="button">☰</button>
+<nav><a href="index.html">🏠 HOME</a><a class="active" href="songrequest.html">🎵 SONG REQUEST</a></nav></div></header>
 <main><section class="section">
 <div class="section-heading"><div class="eyebrow">LIVE FROM KICK CHAT</div><h2>🎵 SONG <span>REQUEST</span></h2><p>Type <strong>!song Artist - Song</strong> in Kick chat. The queue plays in order.</p></div>
 <div class="song-layout">
-<div class="song-player-card"><div class="song-player-wrap"><div id="ytplayer"></div><div id="playerEmpty" class="song-empty">WAITING FOR A SONG REQUEST</div></div>
-<div class="song-now"><div class="song-now-label">NOW PLAYING</div><div id="nowTitle" class="song-now-title">NO SONG PLAYING</div><div id="nowMeta" class="song-now-meta">Waiting for the first song request.</div><div id="status" class="song-status">WAITING</div><button id="nextBtn" class="btn primary" style="margin-top:12px" type="button">NEXT SONG</button></div></div>
-<div class="song-queue-card"><div class="song-queue-title">UP NEXT</div><div id="queueList" class="song-queue-list"><div class="song-empty" style="padding:20px">No songs in the queue.</div></div>
-<div class="song-request-note">REQUEST IN KICK<br><code>!song The Weeknd - Blinding Lights</code></div></div>
+<div class="song-player-card"><div class="song-player-wrap"><div id="ytplayer"></div><div class="song-empty" id="playerEmpty">WAITING FOR A SONG REQUEST</div></div>
+<div class="song-now"><div class="song-now-label">NOW PLAYING</div><div class="song-now-title" id="nowTitle">NO SONG PLAYING</div><div class="song-now-meta" id="nowMeta">Waiting for the first song request.</div><div class="song-status" id="status">WAITING</div><button class="btn primary" id="nextBtn" style="margin-top:12px" type="button">NEXT SONG</button></div></div>
+<div class="song-queue-card"><div class="song-queue-title">UP NEXT</div><div class="song-queue-list" id="queueList"><div class="song-empty" style="padding:20px">No songs in the queue.</div></div>
+<div class="song-request-note">REQUEST IN KICK<br/><code>!song The Weeknd - Blinding Lights</code></div></div>
 </div></section></main>
 <footer><div class="footer-brand">MASKED<span>_5024</span></div><p>© 2026 MASKED_5024. All rights reserved.</p></footer>
 <script src="https://www.youtube.com/iframe_api"></script>

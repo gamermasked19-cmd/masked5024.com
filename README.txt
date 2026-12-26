@@ -1,15 +1,15 @@
 MASKED_5024 WEBSITE
 ====================
 
-Files:
-- index.html
-- style.css
-- masked-5024-logo.png
+The public site keeps the Home, Song Request, Competition, Points System,
+Weekly Challenges, Eligibility, and Community pages.
 
-How to use:
-1. Open index.html in a browser to preview the site.
-2. Upload all three files to a static website host.
-3. Keep the three files in the same folder.
+Removed from the public site:
+- Casino links and Casino page
+- Bonus Hunt
+- Slot Call
+- Guess Balance
+- Leaderboard
 
-Affiliate links are already included in the partner buttons.
-The site includes an affiliate disclosure and 18+ / responsible-gambling wording.
+Upload the contents of this folder to the website root on your static host.
+Keep the HTML, CSS, and image assets together.
