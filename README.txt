@@ -1,8 +1,9 @@
 MASKED_5024 WEBSITE
 ====================
 
-The public site keeps the Home, Song Request, Competition, Points System,
-Weekly Challenges, Eligibility, and Community pages.
+The public site keeps the Home, Song Request, and Community pages.
+The homepage centres the MASKED_5024 logo above five social links: Discord,
+Instagram, Kick, TikTok, and YouTube.
 
 Removed from the public site:
 - Casino links and Casino page
