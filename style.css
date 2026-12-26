@@ -1382,3 +1382,9 @@ body.home-background .hero.home-landing{max-width:1000px;gap:25px;}
 @media(max-width:950px){.home-social-five{grid-template-columns:repeat(3,minmax(0,1fr));}}
 @media(max-width:600px){body.home-background main{min-height:calc(100svh - 130px);padding:24px 5% 32px;}.hero.home-landing{gap:22px!important}.home-logo-wrap{width:min(290px,68vw)}.home-main-logo{max-height:230px}.home-social-five{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.home-social-five .home-social{min-height:68px;padding:10px 9px;gap:8px}.home-social-five .social-icon{width:29px;height:29px;flex-basis:29px}.home-social-five .brand-svg{width:18px;height:18px}}
 @media(max-width:360px){.home-social-five{grid-template-columns:1fr}.home-social-five .home-social{min-height:62px}}
+
+
+/* Slightly larger centred homepage logo */
+body.home-background .home-logo-wrap{width:min(410px,70vw);}
+body.home-background .home-main-logo{max-height:315px;}
+@media(max-width:600px){body.home-background .home-logo-wrap{width:min(330px,76vw);}body.home-background .home-main-logo{max-height:260px;}}
